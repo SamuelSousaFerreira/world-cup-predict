@@ -36,7 +36,7 @@ st.set_page_config(page_title="Previsor Copa do Mundo", page_icon="⚽", layout=
 
 # Marca de build: alterar este valor força o Streamlit Cloud a recarregar o
 # entry-script (evita servir código antigo em cache após commits só de dados).
-APP_BUILD = "2027-01-01T09:12:36Z"
+APP_BUILD = "2027-01-02T09:11:26Z"
 
 # ----------------------------- Estilo (CSS) --------------------------------- #
 st.markdown(
